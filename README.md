@@ -11,10 +11,46 @@ Erlinda Annisa Zahra | 5027241108
 Membuat sebuah rangkaian yang terdiri dari 1 buah ESP32, 1 buah LED dan 1 buah sensor ultrasonic. Dimana memiliki syarat bahwa saat jarak yang diukur oleh sensor ultrasonik < 10 maka LED akan membuat respon lampu berkedip. Lalu akan mengirim data jarak yang diukur oleh sensor ultrasonik ke ThingSpeak.
 
 Langkah pertama kita membuat rangkaian terlebih dahulu. Dimana kita merangkai 2 sensor yaitu ultrasonic dan LED.
-#### Rangkain Sensor Ultrasonic
-#### Rangkain LED
 
-Setelah selesai merakit 2 rangkaian tersebut. Kita melakukan instal aplikasi Arduino IDE
+## Rangkaian ## 
+
+- Mikrokontroler (ESO32)
+![Image](https://github.com/user-attachments/assets/fd38512b-5435-4e09-8513-f557a8b60eff)
+
+- Sensor Ultrasonic
+
+![Image](https://github.com/user-attachments/assets/e561f3c2-438c-48bb-baea-2547538cc7ff)
+
+- LED
+
+![Image](https://github.com/user-attachments/assets/29af1b09-c975-4593-ba1a-e01cbcf3f163)
+
+- Motor Servo
+
+![Image](https://github.com/user-attachments/assets/3d7a7525-2374-44fb-b5c2-55bfc8f090ba)
+
+- Rangkaian Full
+
+![Image](https://github.com/user-attachments/assets/50578756-a935-479e-9d8e-dd1c8b5ee93c)
+
+## Penjelasan ##
+- Sensor Ultrasonic
+  - 5V - VIN (esp32)
+  - TRIG - IO13 (esp32)
+  - ECHO - IO12 (eso32)
+  -  GND - GND (esp32)
+- Motor Servo
+  - GND - GND 
+  - 5V - 5V/VCC 
+  - PWM - IO25 (esp32)
+-LED
+  - GND - GND
+  - D4 - 1015 (esp32)
+
+## Vodeo Simulasi ## 
+https://github.com/user-attachments/assets/fe96f009-3ca2-43f0-9622-28f76cd09dce
+
+Setelah selesai merakit rangkaian tersebut. Kita melakukan instal aplikasi Arduino IDE
 1. kita download [ARDUINO IDE](https://www.arduino.cc/en/software).
 
 2. Setelah menjalankan installer, klik pada pilihan "I Agree"
@@ -168,42 +204,5 @@ Hasil dari ThingSpeak:
 
 ![arduino led](https://github.com/user-attachments/assets/1e62215d-14fb-46ae-9a6c-f9c2ce871e31)
 
-## Rangkaian ## 
-
-- Mikrokontroler (ESO32)
-![Image](https://github.com/user-attachments/assets/fd38512b-5435-4e09-8513-f557a8b60eff)
-
-- Sensor Ultrasonic
-
-![Image](https://github.com/user-attachments/assets/e561f3c2-438c-48bb-baea-2547538cc7ff)
-
-- LED
-
-![Image](https://github.com/user-attachments/assets/29af1b09-c975-4593-ba1a-e01cbcf3f163)
-
-- Motor Servo
-
-![Image](https://github.com/user-attachments/assets/3d7a7525-2374-44fb-b5c2-55bfc8f090ba)
-
-- Rangkaian Full
-
-![Image](https://github.com/user-attachments/assets/50578756-a935-479e-9d8e-dd1c8b5ee93c)
-
-## Penjelasan ##
-- Sensor Ultrasonic
-  - 5V - VIN (esp32)
-  - TRIG - IO13 (esp32)
-  - ECHO - IO12 (eso32)
-  -  GND - GND (esp32)
-- Motor Servo
-  - GND - GND 
-  - 5V - 5V/VCC 
-  - PWM - IO25 (esp32)
--LED
-  - GND - GND
-  - D4 - 1015 (esp32)
-
-## Vodeo Simulasi ## 
-https://github.com/user-attachments/assets/fe96f009-3ca2-43f0-9622-28f76cd09dce
 
 
