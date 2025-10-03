@@ -14,7 +14,7 @@ Langkah pertama kita membuat rangkaian terlebih dahulu. Dimana kita merangkai 2 
 
 ## Rangkaian ## 
 
-- Mikrokontroler (ESO32)
+- Mikrokontroler (ESp32)
 ![Image](https://github.com/user-attachments/assets/fd38512b-5435-4e09-8513-f557a8b60eff)
 
 - Sensor Ultrasonic
