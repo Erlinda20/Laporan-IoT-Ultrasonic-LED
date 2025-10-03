@@ -2,7 +2,7 @@
 
 Nama | NRP
 --- | ---
-Balqis Sani | 5027241002
+Balqis Sani Sabillah| 5027241002
 Erlinda Annisa Zahra | 5027241108
 
 
