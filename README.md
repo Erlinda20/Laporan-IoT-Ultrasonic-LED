@@ -168,8 +168,6 @@ Hasil dari ThingSpeak:
 
 ![arduino led](https://github.com/user-attachments/assets/1e62215d-14fb-46ae-9a6c-f9c2ce871e31)
 
-Hasil dari Arduino Uno:
-
 ## Rangkaian ## 
 
 - Mikrokontroler (ESO32)
