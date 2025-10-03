@@ -49,7 +49,7 @@ Langkah pertama kita membuat rangkaian terlebih dahulu. Dimana kita merangkai 2 
   - GND - GND
   - D4 - 1015 (esp32)
 
-## Vodeo Simulasi ## 
+## Video Simulasi ## 
 https://github.com/user-attachments/assets/fe96f009-3ca2-43f0-9622-28f76cd09dce
 
 Setelah selesai merakit rangkaian tersebut. Kita melakukan instal aplikasi Arduino IDE
