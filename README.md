@@ -25,10 +25,6 @@ Langkah pertama kita membuat rangkaian terlebih dahulu. Dimana kita merangkai 2 
 
 ![Image](https://github.com/user-attachments/assets/29af1b09-c975-4593-ba1a-e01cbcf3f163)
 
-- Motor Servo
-
-![Image](https://github.com/user-attachments/assets/3d7a7525-2374-44fb-b5c2-55bfc8f090ba)
-
 - Rangkaian Full
 
 ![Image](https://github.com/user-attachments/assets/50578756-a935-479e-9d8e-dd1c8b5ee93c)
@@ -39,11 +35,6 @@ Langkah pertama kita membuat rangkaian terlebih dahulu. Dimana kita merangkai 2 
   - TRIG - IO13 (esp32)
   - ECHO - IO12 (eso32)
   -  GND - GND (esp32)
-    
-- Motor Servo
-  - GND - GND 
-  - 5V - 5V/VCC 
-  - PWM - IO25 (esp32)
   
 - LED
   - GND - GND
