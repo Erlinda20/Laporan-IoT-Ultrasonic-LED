@@ -39,11 +39,13 @@ Langkah pertama kita membuat rangkaian terlebih dahulu. Dimana kita merangkai 2 
   - TRIG - IO13 (esp32)
   - ECHO - IO12 (eso32)
   -  GND - GND (esp32)
+    
 - Motor Servo
   - GND - GND 
   - 5V - 5V/VCC 
   - PWM - IO25 (esp32)
--LED
+  
+- LED
   - GND - GND
   - D4 - 1015 (esp32)
 
